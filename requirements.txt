@@ -1,6 +1,6 @@
 # ML
 packaging==23.2
-langchain==0.1.16
+langchain==0.3.30
 langchain_community
 langchain_openai
 langchain_text_splitters
